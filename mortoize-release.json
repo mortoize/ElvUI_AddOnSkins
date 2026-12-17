@@ -2,8 +2,8 @@
   "schema": 1,
   "addon": "ElvUI_AddOnSkins",
   "repository": "mortoize/ElvUI_AddOnSkins",
-  "version": "2026.12.16-Mortoize-RC1",
-  "asset": "ElvUI_AddOnSkins-2026.12.16-Mortoize-RC1.zip",
+  "version": "2026.12.17-Mortoize-RC1",
+  "asset": "ElvUI_AddOnSkins-2026.12.17-Mortoize-RC1.zip",
   "roots": [
     "ElvUI_AddOnSkins"
   ],
